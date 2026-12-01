@@ -4,8 +4,7 @@ You will build a small agent (a harness + tools) that plays the Snakes &
 Ladders game for you. Install these three things first:
 
 1. Muse (the coding agent you will develop with)
-   - Install Muse following the installation instructions provided for
-     this workshop / your organisation.
+   - Install Muse by following the instructions in https://dev.meta.ai/products/muse-code
    - Verify it runs:  musecode --version
 
 2. Node.js (the runtime for your harness and tools)
